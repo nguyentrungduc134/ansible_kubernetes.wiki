@@ -10,5 +10,6 @@ Use many hosts by the same first letters: k8s
       tags: ['docker','run']
 #run test on a node first
  ansible-playbook -b -i inventory main.yml -uroot --tags "run" --limit=node2
+#ansible.builtin.to_nice_json filter – Convert variable to ‘nicely formatted’ JSON string[](https://docs.ansible.com/ansible/latest/collections/ansible/builtin/to_nice_json_filter.html#ansible-builtin-to-nice-json-filter-convert-variable-to-nicely-formatted-json-string)
 
 
