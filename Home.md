@@ -5,5 +5,7 @@ Use many hosts by the same first letters: k8s
 - name: Run the equivalent of "apt-get update" as a separate step
   ansible.builtin.apt:
     update_cache: yes
-
+# using tags to run specifice roles
+    - role: geerlingguy.docker
+      tags: ['docker','run']
 
