@@ -1,4 +1,5 @@
-kubernetes installation 
+kubernetes installation:
+ https://computingforgeeks.com/install-kubernetes-cluster-ubuntu-jammy/#3-1-upgrade-your-ubuntu-servers
 #Troubleshoot tips:
 Use many hosts by the same first letters: k8s
 #Update apt packages
